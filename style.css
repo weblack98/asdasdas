@@ -1,0 +1,41 @@
+/* General */
+*{box-sizing:border-box}
+body{font-family:Inter,Arial, sans-serif; background:#111; margin:0; min-height:100vh; color:#fff; display:flex; align-items:center; justify-content:center}
+.container{width:100%; max-width:1100px; padding:20px}
+header{display:flex; justify-content:space-between; align-items:center; margin-bottom:12px}
+h1{margin:0; font-size:24px}
+.stats{display:flex; gap:12px; align-items:center}
+.stats input{width:80px; padding:6px; border-radius:6px; border:none; font-size:16px}
+
+/* Machine */
+.machine{display:flex; gap:10px; justify-content:center; background:linear-gradient(180deg,#0f1724,#071023); padding:18px; border-radius:14px; box-shadow:0 10px 40px rgba(0,0,0,0.6), 0 0 30px rgba(255,200,0,0.06)}
+.reel{width:140px; height:420px; border-radius:12px; border:3px solid rgba(255,215,0,0.9); overflow:hidden; background:#000; display:flex; flex-direction:column; align-items:center; padding-top:6px; padding-bottom:6px}
+
+/* Slot squares */
+.slot{width:128px; height:128px; margin:6px 0; border-radius:10px; background-image:url('img/symbols.png'); background-size:512px 512px; background-repeat:no-repeat; box-shadow: inset 0 2px 8px rgba(255,255,255,0.06), 0 6px 18px rgba(0,0,0,0.6)}
+
+/* sprite positions (128x128 grid) */
+.symbol-10{background-position:0 0}
+.symbol-j{background-position:-128px 0}
+.symbol-q{background-position:-256px 0}
+.symbol-fire{background-position:0 -128px}
+.symbol-water{background-position:-128px -128px}
+.symbol-wind{background-position:-256px -128px}
+.symbol-lightning{background-position:0 -256px}
+.symbol-rock{background-position:-128px -256px}
+
+/* controls */
+.controls{display:flex; align-items:center; gap:12px; margin-top:12px; justify-content:center}
+button{padding:12px 24px; font-size:18px; border-radius:10px; border:none; background:linear-gradient(180deg,#ffd54a,#ffb300); cursor:pointer; box-shadow:0 6px 18px rgba(0,0,0,0.5)}
+button:disabled{opacity:0.5; cursor:not-allowed}
+.message{min-width:240px; text-align:center; font-weight:700}
+
+/* payline highlight */
+.payline{position:absolute; pointer-events:none; top:0; left:0; right:0; bottom:0}
+.win{outline:4px solid rgba(255,215,0,0.6); box-shadow:0 0 24px rgba(255,200,0,0.2)}
+
+/* responsive */
+@media (max-width:800px){
+  .reel{width:90px; height:270px}
+  .slot{width:82px; height:82px; background-size:330px 330px}
+}

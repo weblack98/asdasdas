@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Slot Elemental Pro - Ready</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎰 Slot Elemental Pro</h1>
+      <div class="stats">
+        <div>💰 Créditos: <span id="credits">1000</span></div>
+        <div>💵 Apuesta: <input id="bet" type="number" value="50" min="1" step="1"></div>
+      </div>
+    </header>
+
+    <main>
+      <div class="machine">
+        <!-- 6 reels, each shows 3 visible slots -->
+        <div class="reel" id="reel0"><div class="slot slot0"></div><div class="slot slot1"></div><div class="slot slot2"></div></div>
+        <div class="reel" id="reel1"><div class="slot slot0"></div><div class="slot slot1"></div><div class="slot slot2"></div></div>
+        <div class="reel" id="reel2"><div class="slot slot0"></div><div class="slot slot1"></div><div class="slot slot2"></div></div>
+        <div class="reel" id="reel3"><div class="slot slot0"></div><div class="slot slot1"></div><div class="slot slot2"></div></div>
+        <div class="reel" id="reel4"><div class="slot slot0"></div><div class="slot slot1"></div><div class="slot slot2"></div></div>
+        <div class="reel" id="reel5"><div class="slot slot0"></div><div class="slot slot1"></div><div class="slot slot2"></div></div>
+      </div>
+
+      <div class="controls">
+        <button id="spin">🎯 GIRAR</button>
+        <div id="message" class="message"></div>
+      </div>
+    </main>
+  </div>
+
+  <audio id="spinSound" src="sounds/spin.wav"></audio>
+  <audio id="stopSound" src="sounds/stop.wav"></audio>
+  <audio id="winSound" src="sounds/win.wav"></audio>
+  <audio id="bgMusic" src="sounds/bgmusic.wav" loop></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
